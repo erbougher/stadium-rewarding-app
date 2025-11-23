@@ -1,0 +1,338 @@
+/* Enhanced Soft Pink Theme - Everything Pink with White Text! */
+
+/* Page background */
+body {
+    background-color: #ffe4e9 !important;
+    color: #333 !important;
+}
+
+/* Headers and sections - WHITE TEXT */
+.page-header {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    border: 3px solid #ff8fa3 !important;
+    color: white !important;
+}
+
+.page-header h1, .page-header p {
+    color: white !important;
+}
+
+.section-header {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    border: 2px solid #ff8fa3 !important;
+    color: white !important;
+}
+
+.header {
+    background: linear-gradient(135deg, #fff0f3 0%, #ffe4e9 100%) !important;
+    border: 3px solid #ffb3c1 !important;
+}
+
+.header h1 {
+    color: #ff7a91 !important;
+}
+
+/* Tables - WHITE TEXT in headers */
+.table-container {
+    background-color: #fff0f3 !important;
+    border: 3px solid #ffb3c1 !important;
+}
+
+.table {
+    background-color: white !important;
+}
+
+.table thead, .table-dark {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    border-color: #ffb3c1 !important;
+    color: white !important;
+}
+
+.table thead th {
+    border-color: #ff8fa3 !important;
+    color: white !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fff5f7 !important;
+}
+
+.table-striped tbody tr:nth-of-type(even) {
+    background-color: white !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #ffe4e9 !important;
+}
+
+.table td, .table th {
+    border-color: #ffc9d4 !important;
+}
+
+.table-bordered {
+    border: 2px solid #ffb3c1 !important;
+}
+
+/* Keep table body text dark for readability */
+.table tbody td {
+    color: #333 !important;
+}
+
+/* Forms */
+.form-container {
+    background: linear-gradient(135deg, #fff5f7 0%, #fff0f3 100%) !important;
+    border: 3px solid #ffc9d4 !important;
+}
+
+.form-control {
+    border: 2px solid #ffc9d4 !important;
+    background-color: white !important;
+    color: #333 !important;
+}
+
+.form-control:focus {
+    border-color: #ff8fa3 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 143, 163, 0.3) !important;
+    background-color: #fff5f7 !important;
+}
+
+.form-select {
+    border: 2px solid #ffc9d4 !important;
+    color: #333 !important;
+}
+
+.form-select:focus {
+    border-color: #ff8fa3 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 143, 163, 0.3) !important;
+}
+
+.form-label {
+    color: #ff7a91 !important;
+    font-weight: 600 !important;
+}
+
+/* Buttons - WHITE TEXT */
+.btn-primary {
+    background: linear-gradient(135deg, #ff8fa3 0%, #ffb3c1 100%) !important;
+    border-color: #ff8fa3 !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #ff7a91 0%, #ff8fa3 100%) !important;
+    border-color: #ff7a91 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(255, 143, 163, 0.3) !important;
+    color: white !important;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    border-color: #ffb3c1 !important;
+    color: white !important;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #ffa0b4 0%, #ffb3c1 100%) !important;
+    border-color: #ffa0b4 !important;
+    color: white !important;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ffc9d4 0%, #ffe4e9 100%) !important;
+    border-color: #ffb3c1 !important;
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #ffb8c7 0%, #ffc9d4 100%) !important;
+    border-color: #ff8fa3 !important;
+    color: white !important;
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #ff8fa3 0%, #ffb3c1 100%) !important;
+    border-color: #ff8fa3 !important;
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+.btn-info:hover {
+    background: linear-gradient(135deg, #ff7a91 0%, #ff8fa3 100%) !important;
+    border-color: #ff7a91 !important;
+    color: white !important;
+}
+
+.btn-secondary {
+    background-color: #ffc9d4 !important;
+    border-color: #ffb3c1 !important;
+    color: white !important;
+}
+
+.btn-secondary:hover {
+    color: white !important;
+}
+
+.btn-lg {
+    box-shadow: 0 4px 8px rgba(255, 143, 163, 0.2) !important;
+}
+
+/* Special buttons */
+.save-button {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    color: white !important;
+    border: 2px solid #ff8fa3 !important;
+    font-weight: bold !important;
+}
+
+.save-button:hover {
+    background: linear-gradient(135deg, #ff8fa3 0%, #ffb3c1 100%) !important;
+    color: white !important;
+}
+
+/* Modals - WHITE TEXT in header */
+.modal-header {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    color: white !important;
+    border-bottom: 3px solid #ff8fa3 !important;
+}
+
+.modal-title {
+    color: white !important;
+    font-weight: bold !important;
+}
+
+.modal-content {
+    border: 3px solid #ffb3c1 !important;
+    background-color: #fff5f7 !important;
+}
+
+.modal-body {
+    background-color: white !important;
+}
+
+.modal-footer {
+    background-color: #fff0f3 !important;
+    border-top: 2px solid #ffc9d4 !important;
+}
+
+/* Navbar - WHITE TEXT */
+.navbar-custom {
+    background: linear-gradient(135deg, #ffb3c1 0%, #ffc9d4 100%) !important;
+    border-bottom: 3px solid #ff8fa3 !important;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold !important;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: white !important;
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 5px;
+}
+
+.nav-link.active {
+    color: white !important;
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    border-radius: 5px;
+}
+
+.nav-link.disabled {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Search button in navbar */
+.navbar .btn-outline-secondary {
+    color: white !important;
+    border-color: white !important;
+}
+
+.navbar .btn-outline-secondary:hover {
+    background-color: white !important;
+    color: #ff8fa3 !important;
+}
+
+/* Filter/Search section */
+.filter-section {
+    background: linear-gradient(135deg, #fff5f7 0%, #fff0f3 100%) !important;
+    border: 3px solid #ffc9d4 !important;
+}
+
+.search-label {
+    color: #ff7a91 !important;
+}
+
+/* Container styling */
+.container {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+    padding: 20px !important;
+    border-radius: 15px !important;
+}
+
+/* Text colors for special elements */
+.text-success {
+    color: #ff8fa3 !important;
+}
+
+.text-primary {
+    color: #ff7a91 !important;
+}
+
+.text-muted {
+    color: #999 !important;
+}
+
+/* Messages */
+.error-message {
+    background-color: #ffe4e9 !important;
+    color: #c9356d !important;
+    padding: 10px !important;
+    border: 2px solid #ffb3c1 !important;
+    border-radius: 5px !important;
+}
+
+.success-message {
+    background-color: #fff0f3 !important;
+    color: #ff7a91 !important;
+    padding: 10px !important;
+    border: 2px solid #ffc9d4 !important;
+    border-radius: 5px !important;
+}
+
+/* Editable score styling */
+.editable-score {
+    border: 2px solid #ffc9d4 !important;
+    background-color: #fff0f3 !important;
+    color: #ff7a91 !important;
+}
+
+/* Footer */
+.footer {
+    color: #ff8fa3 !important;
+}
+
+.footer a {
+    color: #ff7a91 !important;
+}
+
+.footer a:hover {
+    color: #ffb3c1 !important;
+}
+
+/* Btn-close (X button in modals) */
+.btn-close {
+    filter: brightness(0) saturate(100%) invert(100%);
+}
+
+/* Input placeholders */
+input::placeholder {
+    color: #c9356d !important;
+    opacity: 0.6;
+}
